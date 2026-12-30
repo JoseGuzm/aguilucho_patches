@@ -1,5 +1,16 @@
 {
   "schema_version": 1,
-  "latest_version": 7,
-  "patches": []
+  "latest_version": 8,
+  "patches": [
+    {
+      "version": 8,
+      "sermonId": 959,
+      "paragraphId": 81173,
+      "referenceLabel": "1963 · PERDON · PÁRRAFO 85",
+      "action": "replace_text",
+      "startOffset": 0,
+      "endOffset": 709,
+      "text": "Tarareémosla. Ahora, mientras la están tarareando: “Yo le amo”; ¿cuántos Bautistas hay aquí?, levanten su mano. ¿Presbiterianos? ¿Luteranos? ¿Nazarenos?, ¿Santos Peregrinos?, ¿Pentecostales? ¡Oh, vaya! ¡Miren la gente! Todos juntos... ¿Qué hemos hecho ahora cuando hemos venido bajo la cruz, bajo la gracia perdonadora? Todos somos perdonados, no por nuestra iglesia, sino por el Calvario. Saludémonos de mano con los Metodistas, Bautistas, y Pentecostales, ahora, cuando la cantemos otra vez. Yo le amo, yo le amo, Porque Él a mí me amó; Y me compró mi salvación, Allá en la cruz. Ahora, la cantamos para que cada uno pueda oírla. Ahora inclinemos nuestros rostros y levantemos las dos manos a Dios. Y con todo nuestro corazón, si lo amamos, digámoslo así ahora. Yo le amo, yo le amo, Porque Él a mí me amó; Y me compró mi salvación, Allá en la cruz."
+    }
+  ]
 }
