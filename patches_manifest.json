@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "latest_version": 10,
+  "latest_version": 8,
   "patches": [
     {
-      "version": 10,
+      "version": 9,
       "released_at": "2026-12-30",
       "updates": [
         {
