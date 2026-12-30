@@ -1,5 +1,18 @@
 {
   "schema_version": 1,
-  "latest_version": 8,
-  "patches": []
+  "latest_version": 9,
+  "patches": [
+    {
+      "version": 9,
+      "released_at": "2026-12-30",
+      "updates": [
+        {
+          "sermon_id": 959,
+          "paragraph_number": 1,
+          "text": "PRUEBA OTA V9 - Si ves esto, el parche se aplicó correctamente."
+        }
+      ],
+      "deletes": []
+    }
+  ]
 }
