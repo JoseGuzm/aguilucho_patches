@@ -1,48 +1,5 @@
 {
   "schema_version": 1,
   "latest_version": 8,
-  "patches": [
-    {
-      "version": 8,
-      "released_at": "2026-12-30",
-      "updates": [
-        {
-          "sermon_id": 959,
-          "paragraph_number": 85,
-          "text": "Tarareémosla. Ahora, mientras la están tarareando: “Yo le amo”; ¿cuántos Bautistas hay aquí?, levanten su mano. ¿Presbiterianos? ¿Luteranos? ¿Nazarenos?, ¿Santos Peregrinos?, ¿Pentecostales? ¡Oh, vaya! ¡Miren la gente! Todos juntos... ¿Qué hemos hecho ahora cuando hemos venido bajo la cruz, bajo la gracia perdonadora? Todos somos perdonados, no por nuestra iglesia, sino por el Calvario. Saludémonos de mano con los Metodistas, Bautistas, y Pentecostales, ahora, cuando la cantemos otra vez. Yo le amo, yo le amo, Porque Él a mí me amó; Y me compró mi salvación, Allá en la cruz. Ahora, la cantamos para que cada uno pueda oírla. Ahora inclinemos nuestros rostros y levantemos las dos manos a Dios. Y con todo nuestro corazón, si lo amamos, digámoslo así ahora. Yo le amo, yo le amo, Porque Él a mí me amó; Y me compró mi salvación, Allá en la cruz."
-        }
-      ],
-      "deletes": [
-        { "sermon_id": 959, "paragraph_id": 81174 },
-        { "sermon_id": 959, "paragraph_id": 81175 },
-        { "sermon_id": 959, "paragraph_id": 81176 },
-        { "sermon_id": 959, "paragraph_id": 81177 },
-        { "sermon_id": 959, "paragraph_id": 81178 },
-        { "sermon_id": 959, "paragraph_id": 81179 },
-        { "sermon_id": 959, "paragraph_id": 81180 },
-        { "sermon_id": 959, "paragraph_id": 81181 },
-        { "sermon_id": 959, "paragraph_id": 81182 },
-        { "sermon_id": 959, "paragraph_id": 81183 },
-        { "sermon_id": 959, "paragraph_id": 81184 },
-        { "sermon_id": 959, "paragraph_id": 81185 },
-        { "sermon_id": 959, "paragraph_id": 81186 },
-        { "sermon_id": 959, "paragraph_id": 81187 },
-        { "sermon_id": 959, "paragraph_id": 81188 },
-        { "sermon_id": 959, "paragraph_id": 81189 },
-        { "sermon_id": 959, "paragraph_id": 81190 },
-        { "sermon_id": 959, "paragraph_id": 81191 },
-        { "sermon_id": 959, "paragraph_id": 81192 },
-        { "sermon_id": 959, "paragraph_id": 81193 },
-        { "sermon_id": 959, "paragraph_id": 81194 },
-        { "sermon_id": 959, "paragraph_id": 81195 },
-        { "sermon_id": 959, "paragraph_id": 81196 },
-        { "sermon_id": 959, "paragraph_id": 81197 },
-        { "sermon_id": 959, "paragraph_id": 81198 },
-        { "sermon_id": 959, "paragraph_id": 81199 },
-        { "sermon_id": 959, "paragraph_id": 81200 },
-        { "sermon_id": 959, "paragraph_id": 81201 },
-        { "sermon_id": 959, "paragraph_id": 81202 }
-      ]
-    }
-  ]
+  "patches": []
 }
