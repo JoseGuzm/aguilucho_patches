@@ -1,5 +1,18 @@
 {
   "schema_version": 1,
-  "latest_version": 8,
-  "patches": []
+  "latest_version": 9,
+  "patches": [
+    {
+      "version": 9,
+      "released_at": "2026-12-30",
+      "updates": [
+        {
+          "sermon_id": 533,
+          "paragraph_number": 75,
+          "text": "Señor Dios, ten misericordia solo ahora, Señor. Y permite que Tu Espíritu se mueva en este edificio y sane a cada persona que está en la Presencia Divina. Esta noche Tú mismo has probado que eres Dios. Tú eres Dios ayer, Dios hoy. Tú no eres un fuego pintado o un Dios histórico. Tú eres un Dios que siempre ha sido Dios y siempre será Dios. Y Padre, yo oro así como Tú mismo te has manifestado al salvar a los pecadores y sanando a las personas que se encontraban en una situación que no podían ser sanadas, luego vieron el milagro del Señor Jesús. Dios, concede que cada uno de ellos pueda ser sanado ahora mismo. Satanás, vete de este edificio y sal fuera de aquí. Te lo ordeno en el Nombre de Jesucristo, deja ir a estas personas. ¿Aceptan Uds. su sanidad? Levanten sus manos a Él, digan: “Señor, lo creo. Yo lo creo. Todo es posible, Señor, yo lo creo”. Muy bien. Si Uds. lo creen con todo el corazón, Uds. que inclinaron sus rostros hace unos minutos para recibirle a Él como su Salvador, inclinen sus rostros otra vez solo por un minuto, cada uno de Uds. Si inclinan sus rostros solo por un minuto ahora…. Hermano Sweet, aquí en este preciso momento mientras Ud. está dirigiendo la oración. Dios le bendiga."
+        }
+      ],
+      "deletes": []
+    }
+  ]
 }
